@@ -273,7 +273,7 @@
       "text": "Trader Joe's Tea Tree Tingle Shampoo — Trader Joe's"
     },
     {
-      "checked": false,
+      "checked": true,
       "id": 35,
       "note": "Best bulk deal: Costco's 8-count is $17.99 — about $2.25 a sponge (costco.com, checked 24 Nov 2026). A single Scrub Mommy is $3.88 at Walmart and Amazon's 3-pack works out to $5.85 each, so Costco is the place to stock up.",
       "recipeTitle": "",
@@ -281,12 +281,44 @@
       "text": "Scrub Mommy sponges, 8-count variety pack"
     },
     {
-      "checked": false,
+      "checked": true,
       "id": 36,
       "note": "At Walmart: $8.74 on sale ($10.48 regular) for the 4-count — $2.19 a sponge (price noted 24 Nov 2026). A touch cheaper per sponge than Costco's regular 8-count price, in a smaller pack.",
       "recipeTitle": "",
       "storeId": "store-walmart-t3hbot",
       "text": "Scrub Mommy sponges, 4-count"
+    },
+    {
+      "checked": false,
+      "id": 37,
+      "note": "",
+      "recipeTitle": "",
+      "storeId": null,
+      "text": "Bananas, 1 bunch"
+    },
+    {
+      "checked": false,
+      "id": 38,
+      "note": "",
+      "recipeTitle": "",
+      "storeId": null,
+      "text": "Milk"
+    },
+    {
+      "checked": true,
+      "id": 39,
+      "note": "",
+      "recipeTitle": "",
+      "storeId": "store-costco-gaw3vm",
+      "text": "Butter"
+    },
+    {
+      "checked": true,
+      "id": 40,
+      "note": "",
+      "recipeTitle": "",
+      "storeId": "store-costco-gaw3vm",
+      "text": "Chocolate whey protein powder"
     }
   ]
 }

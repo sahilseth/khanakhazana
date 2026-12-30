@@ -11,20 +11,24 @@
         "Refrigerate for at least 4 hours, ideally overnight. Stir and add banana slices and chocolate chips right before serving."
       ],
       "estimate": {
-        "carbs": 42.6,
-        "fat": 9.6,
-        "kcal": 395,
+        "carbs": 42,
+        "fat": 9.8,
+        "kcal": 399,
         "matched": 6,
         "perServing": {
-          "carbs": 42.6,
-          "fat": 9.6,
-          "kcal": 395,
+          "carbs": 42,
+          "fat": 9.8,
+          "kcal": 399,
           "matched": 6,
-          "protein": 35.5,
+          "protein": 37,
           "total": 9
         },
-        "protein": 35.5,
-        "total": 9
+        "protein": 37,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 9,
+        "verifiedMatched": 2
       },
       "id": "overnight-oats",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA0MzQ2LWxkMm95Mzh5",
@@ -65,20 +69,24 @@
         "Cook both sides with ghee or oil on a tawa until golden. Serve with curd or raita, green chutney and butter."
       ],
       "estimate": {
-        "carbs": 259.1,
-        "fat": 43.4,
-        "kcal": 1684,
+        "carbs": 250.8,
+        "fat": 47,
+        "kcal": 1640,
         "matched": 7,
         "perServing": {
-          "carbs": 25.9,
-          "fat": 4.3,
-          "kcal": 168,
+          "carbs": 25.1,
+          "fat": 4.7,
+          "kcal": 164,
           "matched": 7,
-          "protein": 6.4,
+          "protein": 7.2,
           "total": 14
         },
-        "protein": 63.6,
-        "total": 14
+        "protein": 72,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 14,
+        "verifiedMatched": 2
       },
       "id": "chickpea-paneer-parantha",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA0NTYzLTFqN2E2anQ4",
@@ -126,13 +134,17 @@
         "Garnish with coriander and chilli oil."
       ],
       "estimate": {
-        "carbs": 132.8,
-        "fat": 21.6,
-        "kcal": 856,
+        "carbs": 133.9,
+        "fat": 21.9,
+        "kcal": 876,
         "matched": 9,
         "perServing": null,
-        "protein": 38.3,
-        "total": 14
+        "protein": 41.4,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 14,
+        "verifiedMatched": 2
       },
       "id": "daal-oats",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA0NjM5LWtrY21xMGJi",
@@ -182,8 +194,12 @@
         "kcal": 218,
         "matched": 7,
         "perServing": null,
-        "protein": 13,
-        "total": 11
+        "protein": 13.1,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 11,
+        "verifiedMatched": 1
       },
       "id": "paneer-sandwich",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA0NzM2LWZxc3NycHJu",
@@ -238,8 +254,12 @@
           "protein": 8.1,
           "total": 15
         },
-        "protein": 48.6,
-        "total": 15
+        "protein": 48.4,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 15,
+        "verifiedMatched": 2
       },
       "id": "stuffed-chana-chilla",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA0ODM4LTBqM3JhaWNr",
@@ -288,18 +308,22 @@
       "estimate": {
         "carbs": 90.6,
         "fat": 36.9,
-        "kcal": 798,
+        "kcal": 796,
         "matched": 9,
         "perServing": {
           "carbs": 30.2,
           "fat": 12.3,
-          "kcal": 266,
+          "kcal": 265,
           "matched": 9,
-          "protein": 8.4,
+          "protein": 8.5,
           "total": 16
         },
-        "protein": 25.1,
-        "total": 16
+        "protein": 25.5,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 16,
+        "verifiedMatched": 3
       },
       "id": "dahi-besan-toast",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA0OTcxLWNiM2tudzd4",
@@ -357,11 +381,15 @@
           "fat": 11,
           "kcal": 371,
           "matched": 8,
-          "protein": 10.2,
+          "protein": 10.1,
           "total": 14
         },
-        "protein": 35.8,
-        "total": 14
+        "protein": 35.5,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 14,
+        "verifiedMatched": 1
       },
       "id": "protein-packed-poha",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA1MDUyLTV5anUxc2tm",
@@ -407,13 +435,17 @@
         "Bake for 15 minutes or until the top has nicely browned. Let cool 5-10 minutes, then cut into squares."
       ],
       "estimate": {
-        "carbs": 212.6,
-        "fat": 92,
-        "kcal": 1815,
+        "carbs": 215.6,
+        "fat": 93.8,
+        "kcal": 1828,
         "matched": 4,
         "perServing": null,
-        "protein": 57.7,
-        "total": 8
+        "protein": 53.8,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 8,
+        "verifiedMatched": 2
       },
       "id": "flourless-chickpea-blondies",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA1MTE3LTNqemNhZHpt",
@@ -444,13 +476,13 @@
       "category": "Dessert",
       "cookbooks": [],
       "derivedServing": {
-        "batchGrams": 1766,
+        "batchGrams": 1751,
         "grams": 155,
         "gramsHigh": 165,
         "gramsLow": 155,
         "label": "about 155 g",
         "volumeText": "",
-        "working": "The source states its figures per serving but does not state the serving's size. Worked out from the batch (an estimate, not a stated size): 10 g of the batch's estimated 113.9 g of protein is about 9% of the batch, and the whole batch weighs about 1766 g, worked out from the 11 of 15 ingredient lines that can be weighed — so that serving is about 155 g. Cross-check: calories gives about 165 g. The stated figures themselves are unchanged."
+        "working": "The source states its figures per serving but does not state the serving's size. Worked out from the batch (an estimate, not a stated size): 10 g of the batch's estimated 112.9 g of protein is about 9% of the batch, and the whole batch weighs about 1751 g, worked out from the 11 of 15 ingredient lines that can be weighed — so that serving is about 155 g. Cross-check: calories gives about 165 g. The stated figures themselves are unchanged."
       },
       "derivedServingNote": null,
       "directions": [
@@ -463,13 +495,17 @@
         "For the frosting: add chocolate chips, almond butter, almond milk and pitted dates to a saucepan. Heat on medium, stirring, until chocolate melts and dates soften. Pour into a food processor, add cocoa powder and process, scraping down the bowl, until mostly smooth. Spread over the cooled cake."
       ],
       "estimate": {
-        "carbs": 587.3,
-        "fat": 188.9,
-        "kcal": 4323,
+        "carbs": 586.7,
+        "fat": 191,
+        "kcal": 4333,
         "matched": 11,
         "perServing": null,
-        "protein": 113.9,
-        "total": 15
+        "protein": 112.9,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 15,
+        "verifiedMatched": 3
       },
       "id": "chocolate-protein-cake",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA1MjA2LWloZzNzcWU4",
@@ -534,7 +570,11 @@
         "matched": 9,
         "perServing": null,
         "protein": 26.4,
-        "total": 16
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 16,
+        "verifiedMatched": 3
       },
       "id": "peanut-chutney",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA1Mjc2LWRzZXptMHUx",
@@ -602,7 +642,11 @@
         "matched": 3,
         "perServing": null,
         "protein": 51.5,
-        "total": 4
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 4,
+        "verifiedMatched": 1
       },
       "id": "a-perfect-loaf-of-bread",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA1MzM4LTNhY2xocjBu",
@@ -664,7 +708,11 @@
           "total": 12
         },
         "protein": 18.1,
-        "total": 12
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 12,
+        "verifiedMatched": 0
       },
       "id": "aloo-gajar-matar",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA1NDIxLXFkcGhrMzlh",
@@ -738,7 +786,11 @@
           "total": 13
         },
         "protein": 11.5,
-        "total": 13
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 13,
+        "verifiedMatched": 0
       },
       "id": "aloo-methi",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA1NTE2LWdjY2hsaHB3",
@@ -804,20 +856,24 @@
         "Garnish: ginger julienne, coriander leaves and serve hot along with kulcha."
       ],
       "estimate": {
-        "carbs": 155.6,
+        "carbs": 159.6,
         "fat": 84.9,
-        "kcal": 1527,
+        "kcal": 1555,
         "matched": 8,
         "perServing": {
-          "carbs": 38.9,
+          "carbs": 39.9,
           "fat": 21.2,
-          "kcal": 382,
+          "kcal": 389,
           "matched": 8,
-          "protein": 11.4,
+          "protein": 12.1,
           "total": 29
         },
-        "protein": 45.6,
-        "total": 29
+        "protein": 48.6,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 29,
+        "verifiedMatched": 1
       },
       "id": "amritsari-choley",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA1NjUwLTVuOXBuM3lm",
@@ -884,13 +940,17 @@
         "To serve, ladle soup into individual bowls. Drizzle with reserved kashk and mint oil, then top with a sprinkling of golden onions."
       ],
       "estimate": {
-        "carbs": 474.1,
+        "carbs": 475.1,
         "fat": 187.4,
-        "kcal": 4093,
+        "kcal": 4095,
         "matched": 10,
         "perServing": null,
-        "protein": 165.6,
-        "total": 18
+        "protein": 167.3,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 18,
+        "verifiedMatched": 4
       },
       "id": "ash-reshteh",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA1ODA3LTMwcjdwZTRj",
@@ -933,13 +993,13 @@
         "From Paprika"
       ],
       "derivedServing": {
-        "batchGrams": 1598,
-        "grams": 200,
-        "gramsHigh": 200,
-        "gramsLow": 200,
-        "label": "about 200 g ≈ 13 tbsp",
-        "volumeText": "13 tbsp",
-        "working": "Worked out from the batch, not stated by the source: the whole batch weighs about 1598 g, worked out from the 5 of 9 ingredient lines that can be weighed, so 1 of its 8 servings is about 200 g (about 13 tbsp). The stated figures themselves are unchanged."
+        "batchGrams": 1714,
+        "grams": 215,
+        "gramsHigh": 215,
+        "gramsLow": 215,
+        "label": "about 215 g ≈ 14 tbsp",
+        "volumeText": "14 tbsp",
+        "working": "Worked out from the batch, not stated by the source: the whole batch weighs about 1714 g, worked out from the 5 of 9 ingredient lines that can be weighed, so 1 of its 8 servings is about 215 g (about 14 tbsp). The stated figures themselves are unchanged."
       },
       "derivedServingNote": null,
       "directions": [
@@ -948,20 +1008,24 @@
         "Spread the hummus into a flat serving dish and garnish with the reserved beans and a drizzle of olive oil."
       ],
       "estimate": {
-        "carbs": 410.7,
+        "carbs": 422.7,
         "fat": 254.4,
-        "kcal": 4338,
+        "kcal": 4422,
         "matched": 5,
         "perServing": {
-          "carbs": 51.3,
+          "carbs": 52.8,
           "fat": 31.8,
-          "kcal": 542,
+          "kcal": 553,
           "matched": 5,
-          "protein": 18.1,
+          "protein": 19.2,
           "total": 9
         },
-        "protein": 144.9,
-        "total": 9
+        "protein": 153.9,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 9,
+        "verifiedMatched": 1
       },
       "id": "authentic-middle-eastern-hummus",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA1OTEyLXZ2d2x0c3Zp",
@@ -1031,20 +1095,24 @@
         "The remaining banana loaf, you can wrap in a cling film or keep in a box in the fridge. Warm the banana bread before serving."
       ],
       "estimate": {
-        "carbs": 347.1,
-        "fat": 115.2,
-        "kcal": 2466,
+        "carbs": 339.3,
+        "fat": 117.9,
+        "kcal": 2423,
         "matched": 5,
         "perServing": {
-          "carbs": 28.9,
-          "fat": 9.6,
-          "kcal": 206,
+          "carbs": 28.3,
+          "fat": 9.8,
+          "kcal": 202,
           "matched": 5,
-          "protein": 2.1,
+          "protein": 2.6,
           "total": 11
         },
-        "protein": 25.5,
-        "total": 11
+        "protein": 30.7,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 11,
+        "verifiedMatched": 1
       },
       "id": "banana-bread-eggless-vegan",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA2MDE0LW5xYWZ0M2Fr",
@@ -1089,20 +1157,24 @@
         "Divide between two glasses or mugs and enjoy."
       ],
       "estimate": {
-        "carbs": 89.5,
-        "fat": 19.7,
-        "kcal": 565,
+        "carbs": 88.9,
+        "fat": 19.8,
+        "kcal": 569,
         "matched": 4,
         "perServing": {
-          "carbs": 44.7,
-          "fat": 9.8,
-          "kcal": 283,
+          "carbs": 44.5,
+          "fat": 9.9,
+          "kcal": 285,
           "matched": 4,
-          "protein": 8.8,
+          "protein": 9.6,
           "total": 6
         },
-        "protein": 17.7,
-        "total": 6
+        "protein": 19.2,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 6,
+        "verifiedMatched": 2
       },
       "id": "bedtime-green-smoothie",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0MzA2MDkwLTZzOGY4dTY2",
@@ -1145,20 +1217,24 @@
         "Garnish with fresh ginger, coriander and green chilies."
       ],
       "estimate": {
-        "carbs": 244.7,
+        "carbs": 250.7,
         "fat": 20.7,
-        "kcal": 1450,
+        "kcal": 1492,
         "matched": 5,
         "perServing": {
-          "carbs": 40.8,
+          "carbs": 41.8,
           "fat": 3.5,
-          "kcal": 242,
+          "kcal": 249,
           "matched": 5,
-          "protein": 13.6,
+          "protein": 14.3,
           "total": 12
         },
-        "protein": 81.3,
-        "total": 12
+        "protein": 85.8,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 12,
+        "verifiedMatched": 2
       },
       "id": "chikar-cholay",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDQ5MjMwLTl5emF2eno1",
@@ -1216,7 +1292,11 @@
         "matched": 3,
         "perServing": null,
         "protein": 51.5,
-        "total": 4
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 4,
+        "verifiedMatched": 1
       },
       "id": "country-bread-boule",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDQ5NDMxLXQ0emZqbzV3",
@@ -1263,7 +1343,11 @@
         "matched": 3,
         "perServing": null,
         "protein": 51.5,
-        "total": 4
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 4,
+        "verifiedMatched": 1
       },
       "id": "72-hour-pizza-dough",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDQ5NTQ2LXJxaGUwdTg1",
@@ -1313,13 +1397,17 @@
         "Flip your bread out onto a parchment paper, with a sharp knife score it, and bake for 40 minutes."
       ],
       "estimate": {
-        "carbs": 1327.6,
-        "fat": 17.4,
-        "kcal": 6334,
+        "carbs": 1317.3,
+        "fat": 21,
+        "kcal": 6276,
         "matched": 6,
         "perServing": null,
-        "protein": 179.2,
-        "total": 7
+        "protein": 186.2,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 7,
+        "verifiedMatched": 3
       },
       "id": "bread-rough",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDQ5NjI1LTFsaHFiNHkz",
@@ -1368,13 +1456,17 @@
         "serve the chana dal khichdi steaming hot with yogurt or raita."
       ],
       "estimate": {
-        "carbs": 133.2,
+        "carbs": 135,
         "fat": 19.7,
         "kcal": 817,
         "matched": 4,
         "perServing": null,
-        "protein": 26.5,
-        "total": 8
+        "protein": 26.6,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 8,
+        "verifiedMatched": 1
       },
       "id": "chana-dal-khichdi-recipe-how-to-make-punjabi-chana-dal-khich",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDQ5NzA1LTBjN2tsanZ5",
@@ -1430,7 +1522,11 @@
           "total": 20
         },
         "protein": 10.5,
-        "total": 20
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 20,
+        "verifiedMatched": 0
       },
       "id": "chickpea-shawarma-sandwich",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDQ5ODA5LWpiaXZpanNy",
@@ -1494,7 +1590,11 @@
         "matched": 1,
         "perServing": null,
         "protein": 0,
-        "total": 4
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 4,
+        "verifiedMatched": 0
       },
       "id": "crispy-air-fried-peri-peri-chickpeas",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDQ5ODYxLWVoYmhyeHQ3",
@@ -1546,7 +1646,11 @@
         "matched": 13,
         "perServing": null,
         "protein": 30.5,
-        "total": 26
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 26,
+        "verifiedMatched": 6
       },
       "id": "crispy-honey-chilli-potatoes",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDQ5OTIwLWpjYXJmaDhu",
@@ -1618,7 +1722,11 @@
         "matched": 5,
         "perServing": null,
         "protein": 177.4,
-        "total": 19
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 19,
+        "verifiedMatched": 0
       },
       "id": "don-t-mess-with-texas-chili",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDQ5OTgxLW9saHpnM2Iw",
@@ -1692,13 +1800,17 @@
         "finally serve dahi kadhi with hot steamed rice or roti."
       ],
       "estimate": {
-        "carbs": 42,
+        "carbs": 43,
         "fat": 38.1,
-        "kcal": 573,
+        "kcal": 577,
         "matched": 6,
         "perServing": null,
-        "protein": 17.6,
-        "total": 19
+        "protein": 18.8,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 19,
+        "verifiedMatched": 2
       },
       "id": "dahi-kadhi-recipe-kadhi-chawal-rajasthani-kadhi-besan-ki-kad",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDUwMDY0LWdrZTl1cWh6",
@@ -1764,7 +1876,11 @@
           "total": 20
         },
         "protein": 52.6,
-        "total": 20
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 20,
+        "verifiedMatched": 1
       },
       "id": "dal-makhani-recipe-chef-ranveer-brar",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDUwMTMwLXgzYTd4dDV3",
@@ -1828,20 +1944,24 @@
         "Top with other cake. Frost tops and sides with remaining frosting, reserving some to pipe decorations if desired (3/4 cup frosting)."
       ],
       "estimate": {
-        "carbs": 439.8,
-        "fat": 143.3,
-        "kcal": 3368,
+        "carbs": 442.7,
+        "fat": 145.1,
+        "kcal": 3379,
         "matched": 9,
         "perServing": {
-          "carbs": 22,
-          "fat": 7.2,
-          "kcal": 168,
+          "carbs": 22.1,
+          "fat": 7.3,
+          "kcal": 169,
           "matched": 9,
-          "protein": 4.8,
+          "protein": 4.7,
           "total": 12
         },
-        "protein": 96.7,
-        "total": 12
+        "protein": 93.5,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 12,
+        "verifiedMatched": 4
       },
       "id": "dog-cake-recipe-for-dozer-s-birthday",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDUwMTkyLTc5ZHMwNXFz",
@@ -1910,7 +2030,11 @@
           "total": 14
         },
         "protein": 10.2,
-        "total": 14
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 14,
+        "verifiedMatched": 0
       },
       "id": "dudhi-and-chana-dal-sabzi",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDUwMjc5LXdkemdqbDhq",
@@ -1965,7 +2089,11 @@
         "matched": 5,
         "perServing": null,
         "protein": 51.6,
-        "total": 6
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 6,
+        "verifiedMatched": 1
       },
       "id": "easy-sourdough-sandwich-bread-recipe-bread-machine-dough-cyc",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDUwMzQ0LTdsdzFhOHpt",
@@ -2011,13 +2139,17 @@
         "Enjoy!"
       ],
       "estimate": {
-        "carbs": 127.7,
+        "carbs": 128.1,
         "fat": 257.7,
         "kcal": 3020,
         "matched": 12,
         "perServing": null,
-        "protein": 78.6,
-        "total": 20
+        "protein": 78.8,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 20,
+        "verifiedMatched": 2
       },
       "id": "fall-harvest-buddha-bowl-with-kale-pesto-dressing",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDUwNTEyLWd5aGl3Y2li",
@@ -2077,7 +2209,11 @@
         "matched": 10,
         "perServing": null,
         "protein": 56.3,
-        "total": 16
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 16,
+        "verifiedMatched": 1
       },
       "id": "farro-lentil-salad",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDUwNzY5LTk4d3B0eng5",
@@ -2154,7 +2290,11 @@
           "total": 12
         },
         "protein": 227.9,
-        "total": 12
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 12,
+        "verifiedMatched": 1
       },
       "id": "ghormeh-sabzi-persian-herb-stew-video",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDUwODc1LWxua3p2ZzJi",
@@ -2199,13 +2339,17 @@
       "derivedServingNote": null,
       "directions": [],
       "estimate": {
-        "carbs": 41.8,
-        "fat": 9.6,
-        "kcal": 253,
+        "carbs": 42.6,
+        "fat": 9.2,
+        "kcal": 251,
         "matched": 4,
         "perServing": null,
         "protein": 4.3,
-        "total": 5
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 5,
+        "verifiedMatched": 2
       },
       "id": "green-smoothie",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NDUwOTE5LXNma29wMXRj",
@@ -2249,7 +2393,11 @@
         "matched": 5,
         "perServing": null,
         "protein": 53,
-        "total": 10
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 10,
+        "verifiedMatched": 2
       },
       "id": "homemade-almond-milk",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg3ODUxLWd6YWI2MmJv",
@@ -2311,7 +2459,11 @@
         "matched": 3,
         "perServing": null,
         "protein": 41.8,
-        "total": 5
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 5,
+        "verifiedMatched": 1
       },
       "id": "homemade-artisan-bread-with-or-without-dutch-oven",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4MDEyLWE1eWRpMHlk",
@@ -2357,20 +2509,24 @@
         "Repeat the process until all the dough balls have been cooked. See note below and alternative cooking method."
       ],
       "estimate": {
-        "carbs": 379.8,
-        "fat": 45.2,
-        "kcal": 2147,
+        "carbs": 375.9,
+        "fat": 46.5,
+        "kcal": 2126,
         "matched": 6,
         "perServing": {
-          "carbs": 27.1,
-          "fat": 3.2,
-          "kcal": 153,
+          "carbs": 26.9,
+          "fat": 3.3,
+          "kcal": 152,
           "matched": 6,
-          "protein": 3.4,
+          "protein": 3.6,
           "total": 7
         },
-        "protein": 47.9,
-        "total": 7
+        "protein": 50.5,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 7,
+        "verifiedMatched": 2
       },
       "id": "homemade-pita-bread-recipe",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4MTA3LXdheXdzZGc3",
@@ -2432,7 +2588,11 @@
           "total": 19
         },
         "protein": 72.3,
-        "total": 19
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 19,
+        "verifiedMatched": 1
       },
       "id": "homemade-vegetarian-chili",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4MjEwLXRoODQwcHFj",
@@ -2507,7 +2667,11 @@
         "matched": 2,
         "perServing": null,
         "protein": 61.6,
-        "total": 2
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 2,
+        "verifiedMatched": 2
       },
       "id": "homemade-yogurt",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4MzI3LWpmYWtkdnVu",
@@ -2570,7 +2734,11 @@
           "total": 5
         },
         "protein": 32.2,
-        "total": 5
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 5,
+        "verifiedMatched": 1
       },
       "id": "how-to-make-homemade-pita-bread",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4NDIzLWFvdWo5emZq",
@@ -2621,20 +2789,24 @@
         "Garnish with cilantro leaves and serve warm."
       ],
       "estimate": {
-        "carbs": 183.8,
+        "carbs": 189.8,
         "fat": 59.9,
-        "kcal": 1467,
+        "kcal": 1509,
         "matched": 5,
         "perServing": {
-          "carbs": 30.6,
+          "carbs": 31.6,
           "fat": 10,
-          "kcal": 244,
+          "kcal": 251,
           "matched": 5,
-          "protein": 9.6,
+          "protein": 10.4,
           "total": 8
         },
-        "protein": 57.6,
-        "total": 8
+        "protein": 62.1,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 8,
+        "verifiedMatched": 1
       },
       "id": "instant-pot-kala-chana",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4NDk5LTYxbnYwemly",
@@ -2680,7 +2852,7 @@
         "Stir in the remaining 2 tablespoons of ghee and garnish with a drizzle of heavy cream and cilantro if desired. The dal will continue to thicken as it cools."
       ],
       "estimate": {
-        "carbs": 160.2,
+        "carbs": 160.4,
         "fat": 58.7,
         "kcal": 1388,
         "matched": 7,
@@ -2693,7 +2865,11 @@
           "total": 9
         },
         "protein": 62.3,
-        "total": 9
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 9,
+        "verifiedMatched": 1
       },
       "id": "instant-pot-langar-dal-amritsari-dal",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4NTU0LTltNDlmbW5i",
@@ -2756,20 +2932,24 @@
         "Serve it warm."
       ],
       "estimate": {
-        "carbs": 433.3,
-        "fat": 13,
+        "carbs": 444.4,
+        "fat": 13.6,
         "kcal": 2113,
         "matched": 9,
         "perServing": {
-          "carbs": 216.6,
-          "fat": 6.5,
+          "carbs": 222.2,
+          "fat": 6.8,
           "kcal": 1057,
           "matched": 9,
-          "protein": 19.6,
+          "protein": 19.8,
           "total": 14
         },
-        "protein": 39.1,
-        "total": 14
+        "protein": 39.7,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 14,
+        "verifiedMatched": 3
       },
       "id": "instant-pot-perfect-rice-video",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4NjMyLXh2aGFzdWl5",
@@ -2842,7 +3022,11 @@
         "matched": 2,
         "perServing": null,
         "protein": 66.9,
-        "total": 2
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 2,
+        "verifiedMatched": 1
       },
       "id": "instant-pot-yogurt-12",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4NzY2LTkwZHJtamw5",
@@ -2902,7 +3086,11 @@
         "matched": 5,
         "perServing": null,
         "protein": 12.4,
-        "total": 12
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 12,
+        "verifiedMatched": 0
       },
       "id": "jeera-aloo",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4ODI3LWx6MDJkc2Fj",
@@ -2960,7 +3148,11 @@
           "total": 9
         },
         "protein": 1.5,
-        "total": 9
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 9,
+        "verifiedMatched": 1
       },
       "id": "jump-to",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4ODgyLTd2dWwwZm91",
@@ -2997,20 +3189,24 @@
       "derivedServingNote": null,
       "directions": [],
       "estimate": {
-        "carbs": 345,
+        "carbs": 355,
         "fat": 37,
-        "kcal": 2061,
+        "kcal": 2131,
         "matched": 6,
         "perServing": {
-          "carbs": 53.1,
+          "carbs": 54.6,
           "fat": 5.7,
-          "kcal": 317,
+          "kcal": 328,
           "matched": 6,
-          "protein": 15.7,
+          "protein": 16.9,
           "total": 15
         },
-        "protein": 102.1,
-        "total": 15
+        "protein": 109.6,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 15,
+        "verifiedMatched": 1
       },
       "id": "lahori-chikar-choley",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4OTMxLXVhaGxlMmVs",
@@ -3075,7 +3271,11 @@
           "total": 15
         },
         "protein": 69.4,
-        "total": 15
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 15,
+        "verifiedMatched": 1
       },
       "id": "langar-daal",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg4OTc1LTBvZDFmcHl0",
@@ -3121,7 +3321,7 @@
         "Meanwhile, heat ghee and oil in a pan, add cumin seeds and allow to splutter. ● Add ginger, garlic and green chillies, saute till fragrant. ● Add onions and saute till they turn golden. Add turmeric powder, coriander powder and red chilli powder, mix well and cook for 3-4 minutes. ● Add tomatoes and saute till the ghee begins to separate, add water if sticking, or if needed ● Open the pressure cooker, mash the lentils a little with the back of a spoon/spatula. ● Transfer dal into prepared tadka along with chopped coriander leaves and mix well. ● Garnish with coriander sprig and serve hot."
       ],
       "estimate": {
-        "carbs": 184.4,
+        "carbs": 184.6,
         "fat": 47.9,
         "kcal": 1398,
         "matched": 7,
@@ -3134,7 +3334,11 @@
           "total": 25
         },
         "protein": 67.8,
-        "total": 25
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 25,
+        "verifiedMatched": 1
       },
       "id": "langar-wali-dal-ranveer-brar",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg5MDI0LXN6dGxhaHY2",
@@ -3209,7 +3413,11 @@
           "total": 15
         },
         "protein": 33.3,
-        "total": 15
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 15,
+        "verifiedMatched": 0
       },
       "id": "lauki-chana-dal-recipe-card",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg5MDg3LTNsZHd4N2lp",
@@ -3274,7 +3482,11 @@
           "total": 34
         },
         "protein": 17.4,
-        "total": 34
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 34,
+        "verifiedMatched": 0
       },
       "id": "ma-la-xiang-guo-spicy-numbing-stir-fry-pot",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg5MTQ4LWtrNG9raTBh",
@@ -3363,7 +3575,11 @@
           "total": 8
         },
         "protein": 14.1,
-        "total": 8
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 8,
+        "verifiedMatched": 1
       },
       "id": "makki-ki-roti-recipe-how-to-make-makki-ki-roti",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc0NTg5MjEyLXVxdHdsbTZt",
@@ -3445,13 +3661,17 @@
         "Serve crisp restaurant style masala dosa hot with coconut chutney and sambar"
       ],
       "estimate": {
-        "carbs": 923,
-        "fat": 51.5,
+        "carbs": 937.3,
+        "fat": 52.2,
         "kcal": 4935,
         "matched": 18,
         "perServing": null,
-        "protein": 174.4,
-        "total": 27
+        "protein": 175.1,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 27,
+        "verifiedMatched": 4
       },
       "id": "masala-dosa-hotel-style-with-savory-potato-filling",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk3MzAwLTN5c2M3bDVx",
@@ -3529,7 +3749,11 @@
           "total": 24
         },
         "protein": 13.7,
-        "total": 24
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 24,
+        "verifiedMatched": 1
       },
       "id": "matar-paneer-recipe-matar-paneer-ki-sabji-restaurant-style-m",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk3NDkxLWkxN3ZwN3Jz",
@@ -3591,13 +3815,17 @@
         "Enjoy!"
       ],
       "estimate": {
-        "carbs": 181.3,
+        "carbs": 181.7,
         "fat": 83.2,
         "kcal": 1629,
         "matched": 11,
         "perServing": null,
-        "protein": 53,
-        "total": 26
+        "protein": 52.6,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 26,
+        "verifiedMatched": 2
       },
       "id": "mediterranean-meal-prep",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk3NTc0LWEzd3Zmem84",
@@ -3668,7 +3896,11 @@
           "total": 17
         },
         "protein": 94.4,
-        "total": 17
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 17,
+        "verifiedMatched": 1
       },
       "id": "mom-s-style-rajma-chawal-maa-ki-baat-episode-1-chef-ranveer",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk3NjUxLWEyMWN0bGZj",
@@ -3724,7 +3956,11 @@
         "matched": 4,
         "perServing": null,
         "protein": 47.5,
-        "total": 5
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 5,
+        "verifiedMatched": 1
       },
       "id": "neapolitan-pizza-dough",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk3NzIyLWZmcXd6ZDI5",
@@ -3770,7 +4006,11 @@
         "matched": 3,
         "perServing": null,
         "protein": 9.2,
-        "total": 6
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 6,
+        "verifiedMatched": 0
       },
       "id": "neapolitan-style-marinara-sauce-salsa-di-pomodoro-alla-napol",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk3NzkwLXRmOThsczZt",
@@ -3820,7 +4060,11 @@
         "matched": 2,
         "perServing": null,
         "protein": 42.9,
-        "total": 4
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 4,
+        "verifiedMatched": 1
       },
       "id": "no-knead-bread",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk3ODc5LWE5NHcwcnBs",
@@ -3886,7 +4130,11 @@
           "total": 16
         },
         "protein": 53.8,
-        "total": 16
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 16,
+        "verifiedMatched": 1
       },
       "id": "palak-paneer-spinach-with-indian-cottage-cheese",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk3OTQ4LWkzN3k0dXIy",
@@ -3942,13 +4190,17 @@
         "Enjoy!"
       ],
       "estimate": {
-        "carbs": 254.4,
+        "carbs": 255.7,
         "fat": 145.6,
         "kcal": 2585,
         "matched": 10,
         "perServing": null,
         "protein": 79.8,
-        "total": 14
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 14,
+        "verifiedMatched": 2
       },
       "id": "pesto-quinoa-with-white-beans",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk4MDIwLXpkMmMzdTdn",
@@ -3998,7 +4250,11 @@
         "matched": 5,
         "perServing": null,
         "protein": 18.6,
-        "total": 6
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 6,
+        "verifiedMatched": 1
       },
       "id": "poolish",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk4MTQ3LWtsNnVkb3Ft",
@@ -4056,7 +4312,11 @@
           "total": 16
         },
         "protein": 16.4,
-        "total": 16
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 16,
+        "verifiedMatched": 1
       },
       "id": "potato-curry-recipe-for-masala-dosa-aloo-bhaji-for-masala-do",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk4MjI3LWc4eHFpYml5",
@@ -4111,13 +4371,17 @@
         "Enjoy!"
       ],
       "estimate": {
-        "carbs": 161.1,
+        "carbs": 161.6,
         "fat": 85.6,
         "kcal": 1568,
         "matched": 13,
         "perServing": null,
         "protein": 52.6,
-        "total": 22
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 22,
+        "verifiedMatched": 5
       },
       "id": "protein-packed-buddha-bowl",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk4MzAzLWNqZjA3Z2px",
@@ -4176,7 +4440,11 @@
         "matched": 6,
         "perServing": null,
         "protein": 15.2,
-        "total": 12
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 12,
+        "verifiedMatched": 0
       },
       "id": "pulao",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk4Mzc0LXRyeXJsd3dw",
@@ -4247,18 +4515,22 @@
       "estimate": {
         "carbs": 121.3,
         "fat": 70.6,
-        "kcal": 1308,
+        "kcal": 1305,
         "matched": 18,
         "perServing": {
           "carbs": 30.3,
           "fat": 17.6,
-          "kcal": 327,
+          "kcal": 326,
           "matched": 18,
-          "protein": 11.9,
+          "protein": 12.1,
           "total": 37
         },
-        "protein": 47.6,
-        "total": 37
+        "protein": 48.4,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 37,
+        "verifiedMatched": 4
       },
       "id": "punjabi-kadhi-pakora",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk4NDQxLWIzbDA2NTFh",
@@ -4349,7 +4621,11 @@
           "total": 12
         },
         "protein": 57.6,
-        "total": 12
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 12,
+        "verifiedMatched": 1
       },
       "id": "saag-paneer",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk4NTMzLWo3eG4zZGlx",
@@ -4406,7 +4682,7 @@
       "estimate": {
         "carbs": 133.1,
         "fat": 213.5,
-        "kcal": 2954,
+        "kcal": 2953,
         "matched": 7,
         "perServing": {
           "carbs": 33.3,
@@ -4416,8 +4692,12 @@
           "protein": 34.1,
           "total": 22
         },
-        "protein": 136.3,
-        "total": 22
+        "protein": 136.5,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 22,
+        "verifiedMatched": 2
       },
       "id": "saag-paneer-2",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk4NjI4LTF2aTZ4NnMy",
@@ -4486,7 +4766,11 @@
           "total": 21
         },
         "protein": 13.2,
-        "total": 21
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 21,
+        "verifiedMatched": 0
       },
       "id": "sarson-ka-saag-chef-ranveer-brar",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk4Njc4LXN6OXN4d2Ju",
@@ -4566,20 +4850,24 @@
         "If there is any water, dry if off by cooking in for few minutes on saute mode."
       ],
       "estimate": {
-        "carbs": 123.1,
+        "carbs": 127.1,
         "fat": 26.8,
-        "kcal": 868,
+        "kcal": 896,
         "matched": 6,
         "perServing": {
-          "carbs": 30.8,
+          "carbs": 31.8,
           "fat": 6.7,
-          "kcal": 217,
+          "kcal": 224,
           "matched": 6,
-          "protein": 9.7,
+          "protein": 10.5,
           "total": 12
         },
-        "protein": 38.9,
-        "total": 12
+        "protein": 41.9,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 12,
+        "verifiedMatched": 1
       },
       "id": "sookhe-kale-chane-dry-black-chickpeas-curry",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MDk4NzMwLTJrbTQ5dTBz",
@@ -4642,7 +4930,11 @@
           "total": 16
         },
         "protein": 241.6,
-        "total": 16
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 16,
+        "verifiedMatched": 5
       },
       "id": "sourdough-baguettes",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjM5Njk3LXRpYzNraDE1",
@@ -4692,7 +4984,11 @@
         "matched": 4,
         "perServing": null,
         "protein": 48.9,
-        "total": 6
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 6,
+        "verifiedMatched": 1
       },
       "id": "sourdough-pizza-dough",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjM5ODk3LXNvNXcyYWto",
@@ -4754,7 +5050,11 @@
           "total": 22
         },
         "protein": 40,
-        "total": 22
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 22,
+        "verifiedMatched": 0
       },
       "id": "street-style-chilli-paneer",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwMDk0LXdhZHpzdjdt",
@@ -4819,20 +5119,24 @@
         "Serve Sukha Kala Chana Masala Recipe along with Rava Kesari Bhath/ Sooji Halwa Recipe, and Puri Recipe as prasad for Ashtami or just as a Sunday brunch."
       ],
       "estimate": {
-        "carbs": 122.7,
+        "carbs": 126.7,
         "fat": 26.2,
-        "kcal": 860,
+        "kcal": 888,
         "matched": 5,
         "perServing": {
-          "carbs": 30.7,
+          "carbs": 31.7,
           "fat": 6.5,
-          "kcal": 215,
+          "kcal": 222,
           "matched": 5,
-          "protein": 9.7,
+          "protein": 10.4,
           "total": 12
         },
-        "protein": 38.6,
-        "total": 12
+        "protein": 41.6,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 12,
+        "verifiedMatched": 1
       },
       "id": "sukha-kala-chana-masala-recipe-ashtami-navami-prasad",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwMTg1LWg1NDNldnJ3",
@@ -4899,20 +5203,24 @@
         "Use low fat toppings like raw onion and cilantro or pico de gallo."
       ],
       "estimate": {
-        "carbs": 1090.8,
-        "fat": 35.9,
-        "kcal": 5724,
+        "carbs": 1089.4,
+        "fat": 41.1,
+        "kcal": 5753,
         "matched": 22,
         "perServing": {
-          "carbs": 136.4,
-          "fat": 4.5,
-          "kcal": 716,
+          "carbs": 136.2,
+          "fat": 5.1,
+          "kcal": 719,
           "matched": 22,
-          "protein": 42.4,
+          "protein": 42,
           "total": 43
         },
-        "protein": 339.2,
-        "total": 43
+        "protein": 335.9,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 43,
+        "verifiedMatched": 5
       },
       "id": "texas-vegan-3-bean-chili-instant-pot-slow-cooker-or-stove",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwMjUxLXJ2eHltbDZv",
@@ -5000,7 +5308,11 @@
         "matched": 8,
         "perServing": null,
         "protein": 137.4,
-        "total": 15
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 15,
+        "verifiedMatched": 2
       },
       "id": "the-best-black-bean-burgers-i-ve-ever-had",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwMzA5LWNuOTFsdmp3",
@@ -5077,7 +5389,11 @@
           "total": 12
         },
         "protein": 36.8,
-        "total": 12
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 12,
+        "verifiedMatched": 1
       },
       "id": "the-best-vegan-banana-bread",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwMzYxLXZtbTNzczZ0",
@@ -5145,7 +5461,11 @@
         "matched": 4,
         "perServing": null,
         "protein": 57.9,
-        "total": 6
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 6,
+        "verifiedMatched": 1
       },
       "id": "the-easiest-loaf-of-bread-you-ll-ever-bake",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwNDExLTF4YXQ4NzV3",
@@ -5194,20 +5514,24 @@
         "💡 Pro-Tip: Keep these stored in an airtight container in the fridge for up to a week—if they even last that long! 😉"
       ],
       "estimate": {
-        "carbs": 254.5,
+        "carbs": 258.5,
         "fat": 54.2,
-        "kcal": 1727,
+        "kcal": 1755,
         "matched": 7,
         "perServing": {
-          "carbs": 50.9,
+          "carbs": 51.7,
           "fat": 10.8,
-          "kcal": 345,
+          "kcal": 351,
           "matched": 7,
-          "protein": 16.5,
+          "protein": 17.1,
           "total": 10
         },
-        "protein": 82.4,
-        "total": 10
+        "protein": 85.4,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 10,
+        "verifiedMatched": 5
       },
       "id": "no-bake-high-protein-choco-fudge-bars",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwNDgyLTNiY3R0eDd3",
@@ -5255,20 +5579,24 @@
         "Serve the curry with rice and/or Indian flatbread and garnish with additional cilantro. Store leftovers in the fridge for 3-4 days."
       ],
       "estimate": {
-        "carbs": 144.4,
-        "fat": 40.7,
-        "kcal": 1153,
+        "carbs": 143.9,
+        "fat": 42.8,
+        "kcal": 1165,
         "matched": 8,
         "perServing": {
-          "carbs": 36.1,
-          "fat": 10.2,
-          "kcal": 288,
+          "carbs": 36,
+          "fat": 10.7,
+          "kcal": 291,
           "matched": 8,
-          "protein": 16.2,
+          "protein": 15.9,
           "total": 20
         },
-        "protein": 65,
-        "total": 20
+        "protein": 63.6,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 20,
+        "verifiedMatched": 1
       },
       "id": "vegan-red-lentil-curry",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwNTQwLWF4ZmFkMmpj",
@@ -5326,7 +5654,11 @@
         "matched": 9,
         "perServing": null,
         "protein": 96.5,
-        "total": 14
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 14,
+        "verifiedMatched": 2
       },
       "id": "winter-detox-moroccan-sweet-potato-lentil-soup-slow-cooker",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwNjI4LWdyYmFlOTl4",
@@ -5379,13 +5711,17 @@
         "Allow the cake to cool before demoulding and slicing."
       ],
       "estimate": {
-        "carbs": 203.4,
-        "fat": 69.4,
-        "kcal": 1554,
+        "carbs": 198.2,
+        "fat": 71.3,
+        "kcal": 1525,
         "matched": 9,
         "perServing": null,
-        "protein": 29.2,
-        "total": 14
+        "protein": 32.8,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 14,
+        "verifiedMatched": 4
       },
       "id": "whole-wheat-jaggery-pista-mawa-kesar-cake",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwNjg5LW54cDA3YjIx",
@@ -5438,13 +5774,17 @@
         "Let the cake cool completely before demoulding and slicing."
       ],
       "estimate": {
-        "carbs": 246.8,
-        "fat": 75.8,
-        "kcal": 1728,
+        "carbs": 241.6,
+        "fat": 77.6,
+        "kcal": 1698,
         "matched": 10,
         "perServing": null,
-        "protein": 28.1,
-        "total": 13
+        "protein": 31.7,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 13,
+        "verifiedMatched": 4
       },
       "id": "whole-wheat-jaggery-chocolate-cake",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwNzUyLXoxMWRjbDd4",
@@ -5497,13 +5837,17 @@
         "Allow the cake to cool before demoulding and slicing."
       ],
       "estimate": {
-        "carbs": 199.6,
-        "fat": 59.2,
-        "kcal": 1420,
+        "carbs": 194.4,
+        "fat": 61,
+        "kcal": 1391,
         "matched": 9,
         "perServing": null,
-        "protein": 22.1,
-        "total": 12
+        "protein": 25.7,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 12,
+        "verifiedMatched": 4
       },
       "id": "whole-wheat-jaggery-blueberry-cake",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwODEwLXp1azZoZmxz",
@@ -5553,13 +5897,17 @@
         "Allow the cake to cool before demoulding and slicing."
       ],
       "estimate": {
-        "carbs": 250.5,
-        "fat": 58.2,
-        "kcal": 1593,
+        "carbs": 245.4,
+        "fat": 60,
+        "kcal": 1564,
         "matched": 10,
         "perServing": null,
-        "protein": 22.8,
-        "total": 15
+        "protein": 26.4,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 15,
+        "verifiedMatched": 4
       },
       "id": "whole-wheat-jaggery-christmas-plum-cake",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwODYxLTRteWJjbDY5",
@@ -5612,13 +5960,17 @@
         "Allow the cake to cool before demoulding and slicing."
       ],
       "estimate": {
-        "carbs": 190.1,
-        "fat": 60.5,
-        "kcal": 1391,
+        "carbs": 185.8,
+        "fat": 62,
+        "kcal": 1366,
         "matched": 10,
         "perServing": null,
-        "protein": 22.3,
-        "total": 12
+        "protein": 25.3,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 12,
+        "verifiedMatched": 6
       },
       "id": "whole-wheat-almond-cake",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwOTEwLXU1YTRqMGdt",
@@ -5684,7 +6036,11 @@
           "total": 5
         },
         "protein": 77.6,
-        "total": 5
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 5,
+        "verifiedMatched": 2
       },
       "id": "whey-protein-fruit-smoothie",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1Mzc1MjQwOTg4LXI0MGhzd24y",
@@ -5739,7 +6095,11 @@
           "total": 7
         },
         "protein": 66,
-        "total": 7
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 7,
+        "verifiedMatched": 0
       },
       "id": "soya-paneer-sweet-corn-salad",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1MzcxNDk0NDQ2LTY4YW5ueHBk",
@@ -5776,13 +6136,13 @@
         "From YouTube"
       ],
       "derivedServing": {
-        "batchGrams": 1003,
-        "grams": 250,
-        "gramsHigh": 250,
-        "gramsLow": 250,
-        "label": "about 250 g ≈ 1 cup",
+        "batchGrams": 1015,
+        "grams": 255,
+        "gramsHigh": 255,
+        "gramsLow": 255,
+        "label": "about 255 g ≈ 1 cup",
         "volumeText": "1 cup",
-        "working": "Worked out from the batch, not stated by the source: the whole batch weighs about 1003 g, worked out from the 8 of 8 ingredient lines that can be weighed, so 1 of its 4 servings is about 250 g (about 1 cup). The stated figures themselves are unchanged."
+        "working": "Worked out from the batch, not stated by the source: the whole batch weighs about 1015 g, worked out from the 8 of 8 ingredient lines that can be weighed, so 1 of its 4 servings is about 255 g (about 1 cup). The stated figures themselves are unchanged."
       },
       "derivedServingNote": null,
       "directions": [
@@ -5791,20 +6151,24 @@
         "Add the fresh fruit and nuts right before eating."
       ],
       "estimate": {
-        "carbs": 141,
-        "fat": 54.9,
-        "kcal": 1395,
+        "carbs": 144,
+        "fat": 68.1,
+        "kcal": 1557,
         "matched": 8,
         "perServing": {
-          "carbs": 35.2,
-          "fat": 13.7,
-          "kcal": 349,
+          "carbs": 36,
+          "fat": 17,
+          "kcal": 389,
           "matched": 8,
-          "protein": 22.9,
+          "protein": 25.9,
           "total": 8
         },
-        "protein": 91.8,
-        "total": 8
+        "protein": 103.4,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 8,
+        "verifiedMatched": 4
       },
       "id": "high-protein-overnight-chia-oats",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1MzcxNDkzODIwLXcwc3hyaHlr",
@@ -5858,11 +6222,15 @@
           "fat": 2.1,
           "kcal": 134,
           "matched": 1,
-          "protein": 7.4,
+          "protein": 7.3,
           "total": 6
         },
-        "protein": 29.5,
-        "total": 6
+        "protein": 29.2,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 6,
+        "verifiedMatched": 1
       },
       "id": "kala-chana-soup",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1MzcxNDk0Mzg4LTM1a2lhcjF6",
@@ -5898,13 +6266,13 @@
         "From YouTube"
       ],
       "derivedServing": {
-        "batchGrams": 1016,
+        "batchGrams": 1023,
         "grams": 255,
         "gramsHigh": 255,
         "gramsLow": 255,
         "label": "about 255 g",
         "volumeText": "",
-        "working": "Worked out from the batch, not stated by the source: the whole batch weighs about 1016 g, worked out from the 3 of 6 ingredient lines that can be weighed, so 1 of its 4 servings is about 255 g. The stated figures themselves are unchanged."
+        "working": "Worked out from the batch, not stated by the source: the whole batch weighs about 1023 g, worked out from the 3 of 6 ingredient lines that can be weighed, so 1 of its 4 servings is about 255 g. The stated figures themselves are unchanged."
       },
       "derivedServingNote": null,
       "directions": [
@@ -5913,20 +6281,24 @@
         "Cook on a hot pan like a street-style omelette."
       ],
       "estimate": {
-        "carbs": 136.3,
-        "fat": 42.5,
-        "kcal": 1241,
+        "carbs": 140.7,
+        "fat": 42.6,
+        "kcal": 1266,
         "matched": 3,
         "perServing": {
-          "carbs": 34.1,
-          "fat": 10.6,
-          "kcal": 310,
+          "carbs": 35.2,
+          "fat": 10.7,
+          "kcal": 316,
           "matched": 3,
-          "protein": 21.4,
+          "protein": 21.5,
           "total": 6
         },
-        "protein": 85.7,
-        "total": 6
+        "protein": 86.2,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 6,
+        "verifiedMatched": 1
       },
       "id": "moong-dal-cheela",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1MzcxNDk0MTc1LXZoNWM4ZzF5",
@@ -5982,7 +6354,11 @@
           "total": 5
         },
         "protein": 84,
-        "total": 5
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 5,
+        "verifiedMatched": 0
       },
       "id": "soya-paneer-bhurji",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1MzcxNDk0MjUxLTZxb2U5b3pl",
@@ -6046,7 +6422,11 @@
           "total": 8
         },
         "protein": 57.1,
-        "total": 8
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 8,
+        "verifiedMatched": 0
       },
       "id": "creamy-mushrooms-veggies-zero-cheese-sauce",
       "imageUrl": "./blobs/cmVjaXBlLXBob3Rvcy8xNzk1MzcxNDk0MzI3LXpobTByM2lk",
@@ -6102,7 +6482,11 @@
         "matched": 1,
         "perServing": null,
         "protein": 1.7,
-        "total": 5
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 5,
+        "verifiedMatched": 0
       },
       "id": "orange-cake-whole-orange-almond-flour",
       "imageUrl": null,
@@ -6128,6 +6512,1198 @@
       "summary": "Whole-orange cake: boiled oranges blended to a paste with eggs, almond flour, honey, and baking powder, baked until soft and spongy. Quantities were not shown in the video.",
       "timeText": "45 min bake (plus boiling time, not stated)",
       "title": "Orange Cake (Whole Orange, Almond Flour)"
+    },
+    {
+      "category": "Main Dish",
+      "cookbooks": [],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [
+        "Press the tofu for 10 minutes under a weight wrapped in a clean towel.",
+        "Cut into 1-inch cubes.",
+        "Whisk the tahini with the warm water and soy sauce until smooth, then whisk in the sesame oil, balsamic vinegar, jam and Pickled Garlic Sriracha.",
+        "Pour the marinade over the tofu cubes, cover and refrigerate overnight. Flip or shake after 1 hour so all sides soak.",
+        "Bake at 400°F for 30-35 minutes, flipping halfway, until golden and crisp. Do not eat leftover marinade raw; only brush it on while the tofu is hot.",
+        "Sprinkle with sesame seeds and everything seasoning before serving."
+      ],
+      "estimate": {
+        "carbs": 13.1,
+        "fat": 45.1,
+        "kcal": 562,
+        "matched": 6,
+        "perServing": null,
+        "protein": 36.3,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 10,
+        "verifiedMatched": 2
+      },
+      "id": "overnight-marinated-tofu-sesame-tahini-garlic",
+      "imageUrl": null,
+      "ingredients": [
+        "14 oz extra-firm tofu, 1 block",
+        "3 tbsp soy sauce",
+        "1 tbsp sesame oil",
+        "1 tbsp tahini",
+        "1 tbsp balsamic vinegar",
+        "2 tbsp jam, loosened with a little warm water",
+        "1 tbsp Hot Ones Pickled Garlic Sriracha hot sauce",
+        "1 tbsp warm water",
+        "1 tbsp sesame seeds, to finish",
+        "1-2 tsp everything seasoning, to finish"
+      ],
+      "notes": "Worked-out adaptation made 2026-12-10 from Seth's pantry items, adapted from The Conscious Plant Kitchen sesame-garlic tofu marinade (which used maple syrup, rice vinegar, mirin, garlic and ginger). Nutrition not stated or estimated here; do not treat any app estimate for this recipe as source-stated.",
+      "nutritionManual": null,
+      "proteinText": "",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "",
+      "source": "Adapted from The Conscious Plant Kitchen tofu marinade, using Seth's pantry items",
+      "sourceUrl": "https://www.theconsciousplantkitchen.com/tofu-marinade/",
+      "statedServingSize": null,
+      "summary": "Overnight sesame-tahini garlic marinade for tofu, using soy sauce, sesame oil, tahini, balsamic vinegar, jam and Hot Ones Pickled Garlic Sriracha.",
+      "timeText": "Overnight + 30-35 min bake",
+      "title": "Overnight Marinated Tofu — Sesame-Tahini Garlic"
+    },
+    {
+      "category": "Main Dish",
+      "cookbooks": [],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [
+        "Press the tofu for 10 minutes under a weight wrapped in a clean towel.",
+        "Cut into 1-inch cubes.",
+        "Whisk together the soy sauce, olive oil, balsamic vinegar, jam and Tropical Amarillo hot sauce.",
+        "Pour the marinade over the tofu cubes, cover and refrigerate overnight. Flip or shake after 1 hour so all sides soak.",
+        "Bake at 400°F for 30-35 minutes, flipping halfway, until golden and crisp. Do not eat leftover marinade raw; only brush it on while the tofu is hot.",
+        "Sprinkle with sesame seeds and everything seasoning before serving."
+      ],
+      "estimate": {
+        "carbs": 9.6,
+        "fat": 50.5,
+        "kcal": 592,
+        "matched": 4,
+        "perServing": null,
+        "protein": 33.7,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 8,
+        "verifiedMatched": 2
+      },
+      "id": "overnight-marinated-tofu-sweet-scotch-bonnet-balsamic",
+      "imageUrl": null,
+      "ingredients": [
+        "14 oz extra-firm tofu, 1 block",
+        "2 tbsp soy sauce",
+        "2 tbsp olive oil",
+        "1 tbsp balsamic vinegar",
+        "2 tbsp jam, loosened with a little warm water",
+        "1-2 tbsp Hot Ones Tropical Amarillo hot sauce (Sweet Scotch Bonnet; 1 tbsp for milder heat)",
+        "1 tbsp sesame seeds, to finish",
+        "1-2 tsp everything seasoning, to finish"
+      ],
+      "notes": "Worked-out marinade made 2026-12-10 from Seth's pantry items only. Sweet, sticky and the hottest of the three overnight tofu marinades. Nutrition not stated or estimated here; do not treat any app estimate for this recipe as source-stated.",
+      "nutritionManual": null,
+      "proteinText": "",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "",
+      "source": "Worked out from Seth's pantry items, 2026-12-10",
+      "sourceUrl": "",
+      "statedServingSize": null,
+      "summary": "Overnight sweet Scotch bonnet balsamic marinade for tofu, using soy sauce, olive oil, balsamic vinegar, jam and Hot Ones Tropical Amarillo.",
+      "timeText": "Overnight + 30-35 min bake",
+      "title": "Overnight Marinated Tofu — Sweet Scotch Bonnet Balsamic"
+    },
+    {
+      "category": "Main Dish",
+      "cookbooks": [],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [
+        "Press the tofu for 10 minutes under a weight wrapped in a clean towel.",
+        "Cut into 1-inch cubes.",
+        "Whisk together the Verde hot sauce, soy sauce, sesame oil, olive oil, jam and balsamic vinegar.",
+        "Pour the marinade over the tofu cubes, cover and refrigerate overnight. Flip or shake after 1 hour so all sides soak.",
+        "Bake at 400°F for 30-35 minutes, flipping halfway, until golden and crisp. Do not eat leftover marinade raw; only brush it on while the tofu is hot.",
+        "Sprinkle with sesame seeds and everything seasoning before serving."
+      ],
+      "estimate": {
+        "carbs": 9.6,
+        "fat": 50.5,
+        "kcal": 592,
+        "matched": 5,
+        "perServing": null,
+        "protein": 33.7,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 9,
+        "verifiedMatched": 2
+      },
+      "id": "overnight-marinated-tofu-verde-sesame",
+      "imageUrl": null,
+      "ingredients": [
+        "14 oz extra-firm tofu, 1 block",
+        "3 tbsp Hot Ones Verde Los Calientes hot sauce",
+        "1 tbsp soy sauce",
+        "1 tbsp sesame oil",
+        "1 tbsp olive oil",
+        "1 tbsp jam, loosened with a little warm water",
+        "1 tsp balsamic vinegar",
+        "1 tbsp sesame seeds, to finish",
+        "1-2 tsp everything seasoning, to finish"
+      ],
+      "notes": "Worked-out marinade made 2026-12-10 from Seth's pantry items only. Tangy and herby, middle heat of the three overnight tofu marinades. Nutrition not stated or estimated here; do not treat any app estimate for this recipe as source-stated.",
+      "nutritionManual": null,
+      "proteinText": "",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "",
+      "source": "Worked out from Seth's pantry items, 2026-12-10",
+      "sourceUrl": "",
+      "statedServingSize": null,
+      "summary": "Overnight Verde sesame marinade for tofu, using Hot Ones Verde Los Calientes, soy sauce, sesame oil, olive oil, jam and balsamic vinegar.",
+      "timeText": "Overnight + 30-35 min bake",
+      "title": "Overnight Marinated Tofu — Verde Sesame"
+    },
+    {
+      "category": "Snack",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "hot-chocolate-protein-milk-with-roasted-makhana",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 1 snack). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~20g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 1 snack in the 7-day 100g+ protein pure vegetarian winter meal plan (~120g protein that day).",
+      "timeText": "",
+      "title": "Hot Chocolate Protein Milk with Roasted Makhana"
+    },
+    {
+      "category": "Lunch",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "high-protein-undhiyu-with-bajra-roti-curd",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 1 lunch). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~28g protein (as shown on slide)",
+      "servingSize": "1 piece",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 1 lunch in the 7-day 100g+ protein pure vegetarian winter meal plan (~120g protein that day).",
+      "timeText": "",
+      "title": "High-Protein Undhiyu with Bajra Roti & Curd"
+    },
+    {
+      "category": "Lunch",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "mexican-burrito-bowl-with-black-beans",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 2 lunch). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~29g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 2 lunch in the 7-day 100g+ protein pure vegetarian winter meal plan (~104g protein that day).",
+      "timeText": "",
+      "title": "Mexican Burrito Bowl with Black Beans"
+    },
+    {
+      "category": "Breakfast",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "tiramisu-overnight-oats",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 1 breakfast). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~42g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 1 breakfast in the 7-day 100g+ protein pure vegetarian winter meal plan (~120g protein that day).",
+      "timeText": "",
+      "title": "Tiramisu Overnight Oats"
+    },
+    {
+      "category": "Dinner",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "roasted-pumpkin-soup-crispy-paneer-sourdough-toast",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 2 dinner). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~29g protein (as shown on slide)",
+      "servingSize": "1 piece",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 2 dinner in the 7-day 100g+ protein pure vegetarian winter meal plan (~104g protein that day).",
+      "timeText": "",
+      "title": "Roasted Pumpkin Soup + Crispy Paneer Sourdough Toast"
+    },
+    {
+      "category": "Breakfast",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "masala-paneer-toast",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 2 breakfast). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~26g protein (as shown on slide)",
+      "servingSize": "1 piece",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 2 breakfast in the 7-day 100g+ protein pure vegetarian winter meal plan (~104g protein that day).",
+      "timeText": "",
+      "title": "Masala Paneer Toast"
+    },
+    {
+      "category": "Dinner",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "creamy-spinach-paneer-stuffed-ravioli",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 1 dinner). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~29g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 1 dinner in the 7-day 100g+ protein pure vegetarian winter meal plan (~120g protein that day).",
+      "timeText": "",
+      "title": "Creamy Spinach & Paneer Stuffed Ravioli"
+    },
+    {
+      "category": "Snack",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "high-protein-gajar-ka-halwa",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 2 snack). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~20g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 2 snack in the 7-day 100g+ protein pure vegetarian winter meal plan (~104g protein that day).",
+      "timeText": "",
+      "title": "High-Protein Gajar Ka Halwa"
+    },
+    {
+      "category": "Snack",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "strawberry-pistachio-cheesecake-yogurt-bowl",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 4 snack). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~20g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 4 snack in the 7-day 100g+ protein pure vegetarian winter meal plan (~105g protein that day).",
+      "timeText": "",
+      "title": "Strawberry Pistachio Cheesecake Yogurt Bowl"
+    },
+    {
+      "category": "Breakfast",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "ragi-chocolate-pancakes-with-strawberries-greek-yogurt",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 3 breakfast). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~27g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 3 breakfast in the 7-day 100g+ protein pure vegetarian winter meal plan (~106g protein that day).",
+      "timeText": "",
+      "title": "Ragi Chocolate Pancakes with Strawberries & Greek Yogurt"
+    },
+    {
+      "category": "Lunch",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "sarson-ka-saag-grilled-paneer-makki-roti",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 3 lunch). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~30g protein (as shown on slide)",
+      "servingSize": "1 piece",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 3 lunch in the 7-day 100g+ protein pure vegetarian winter meal plan (~106g protein that day).",
+      "timeText": "",
+      "title": "Sarson Ka Saag, Grilled Paneer & Makki Roti"
+    },
+    {
+      "category": "Lunch",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "toor-dal-dhokli-with-paneer-stuffing",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 4 lunch). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~29g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 4 lunch in the 7-day 100g+ protein pure vegetarian winter meal plan (~105g protein that day).",
+      "timeText": "",
+      "title": "Toor Dal Dhokli with Paneer Stuffing"
+    },
+    {
+      "category": "Snack",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "sesame-date-protein-laddoos-with-warm-milk",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 3 snack). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~21g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 3 snack in the 7-day 100g+ protein pure vegetarian winter meal plan (~106g protein that day).",
+      "timeText": "",
+      "title": "Sesame & Date Protein Laddoos with Warm Milk"
+    },
+    {
+      "category": "Breakfast",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "whipped-paneer-sourdough-toast-with-roasted-tomatoes-pesto",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 4 breakfast). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~27g protein (as shown on slide)",
+      "servingSize": "1 piece",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 4 breakfast in the 7-day 100g+ protein pure vegetarian winter meal plan (~105g protein that day).",
+      "timeText": "",
+      "title": "Whipped Paneer Sourdough Toast with Roasted Tomatoes & Pesto"
+    },
+    {
+      "category": "Dinner",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "creamy-mushroom-paneer-risotto",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 4 dinner). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~29g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 4 dinner in the 7-day 100g+ protein pure vegetarian winter meal plan (~105g protein that day).",
+      "timeText": "",
+      "title": "Creamy Mushroom & Paneer Risotto"
+    },
+    {
+      "category": "Dinner",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "korean-style-sesame-tofu-vegetable-rice-bowl",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 3 dinner). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~28g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 3 dinner in the 7-day 100g+ protein pure vegetarian winter meal plan (~106g protein that day).",
+      "timeText": "",
+      "title": "Korean-Style Sesame Tofu & Vegetable Rice Bowl"
+    },
+    {
+      "category": "Breakfast",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "air-fried-moong-dal-paneer-kachori-with-mint-yogurt",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 5 breakfast). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~27g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 5 breakfast in the 7-day 100g+ protein pure vegetarian winter meal plan (~104g protein that day).",
+      "timeText": "",
+      "title": "Air-Fried Moong Dal & Paneer Kachori with Mint Yogurt"
+    },
+    {
+      "category": "Snack",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "dark-chocolate-peanut-butter-protein-truffles",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 6 snack). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~21g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 6 snack in the 7-day 100g+ protein pure vegetarian winter meal plan (~106g protein that day).",
+      "timeText": "",
+      "title": "Dark Chocolate Peanut Butter Protein Truffles"
+    },
+    {
+      "category": "Breakfast",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "warm-apple-cinnamon-protein-crumble",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 6 breakfast). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~27g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 6 breakfast in the 7-day 100g+ protein pure vegetarian winter meal plan (~106g protein that day).",
+      "timeText": "",
+      "title": "Warm Apple Cinnamon Protein Crumble"
+    },
+    {
+      "category": "Lunch",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "gujarati-bajra-khichda-with-black-urad-curd",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 6 lunch). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~30g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 6 lunch in the 7-day 100g+ protein pure vegetarian winter meal plan (~106g protein that day).",
+      "timeText": "",
+      "title": "Gujarati Bajra Khichda with Black Urad & Curd"
+    },
+    {
+      "category": "Snack",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "warm-kesar-badam-protein-milk",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 5 snack). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~20g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 5 snack in the 7-day 100g+ protein pure vegetarian winter meal plan (~104g protein that day).",
+      "timeText": "",
+      "title": "Warm Kesar Badam Protein Milk"
+    },
+    {
+      "category": "Lunch",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "roasted-beetroot-chickpea-whipped-feta-bowl",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 5 lunch). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~29g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 5 lunch in the 7-day 100g+ protein pure vegetarian winter meal plan (~104g protein that day).",
+      "timeText": "",
+      "title": "Roasted Beetroot, Chickpea & Whipped Feta Bowl"
+    },
+    {
+      "category": "Dinner",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "methi-paneer-with-bajra-roti",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 5 dinner). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~28g protein (as shown on slide)",
+      "servingSize": "1 piece",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 5 dinner in the 7-day 100g+ protein pure vegetarian winter meal plan (~104g protein that day).",
+      "timeText": "",
+      "title": "Methi Paneer with Bajra Roti"
+    },
+    {
+      "category": "Dinner",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "crispy-sweet-potato-black-bean-tacos-with-greek-yogurt",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 6 dinner). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~28g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 6 dinner in the 7-day 100g+ protein pure vegetarian winter meal plan (~106g protein that day).",
+      "timeText": "",
+      "title": "Crispy Sweet Potato & Black Bean Tacos with Greek Yogurt"
+    },
+    {
+      "category": "Lunch",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "bathua-paneer-stuffed-paratha-with-garlic-curd",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 7 lunch). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~30g protein (as shown on slide)",
+      "servingSize": "1 piece",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 7 lunch in the 7-day 100g+ protein pure vegetarian winter meal plan (~106g protein that day).",
+      "timeText": "",
+      "title": "Bathua & Paneer Stuffed Paratha with Garlic Curd"
+    },
+    {
+      "category": "Breakfast",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "turkish-style-whipped-paneer-bowl-with-sourdough-za-atar",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 7 breakfast). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~27g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 7 breakfast in the 7-day 100g+ protein pure vegetarian winter meal plan (~106g protein that day).",
+      "timeText": "",
+      "title": "Turkish-Style Whipped Paneer Bowl with Sourdough & Za'atar"
+    },
+    {
+      "category": "Dinner",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "creamy-roasted-red-pepper-paneer-pasta",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 7 dinner). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~29g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 7 dinner in the 7-day 100g+ protein pure vegetarian winter meal plan (~106g protein that day).",
+      "timeText": "",
+      "title": "Creamy Roasted Red Pepper & Paneer Pasta"
+    },
+    {
+      "category": "Snack",
+      "cookbooks": [
+        "GymNought Winter Meal Plan"
+      ],
+      "derivedServing": null,
+      "derivedServingNote": null,
+      "directions": [],
+      "estimate": {
+        "carbs": 0,
+        "fat": 0,
+        "kcal": 0,
+        "matched": 0,
+        "perServing": null,
+        "protein": 0,
+        "tableLabel": 2,
+        "tableTotal": 110,
+        "tableUsda": 27,
+        "total": 0,
+        "verifiedMatched": 0
+      },
+      "id": "high-protein-black-carrot-halwa",
+      "imageUrl": null,
+      "ingredients": [],
+      "notes": "From Instagram carousel slides only (Day 7 snack). No ingredients, quantities, portions, calories or directions shown on slides; caption says comment WINTER for recipes and portion sizes. Protein is creator-stated on the slide, approximate.",
+      "nutritionManual": null,
+      "proteinText": "~20g protein (as shown on slide)",
+      "servingSize": "1 cup",
+      "servingsCount": null,
+      "servingsText": "Portion not stated",
+      "source": "Rajni Tiwari @gymnought_fitness - 100g Protein Pure Vegetarian 7 Days of Winter Meals",
+      "sourceUrl": "https://www.instagram.com/p/DgrJlElDZvB/",
+      "statedServingSize": null,
+      "summary": "Day 7 snack in the 7-day 100g+ protein pure vegetarian winter meal plan (~106g protein that day).",
+      "timeText": "",
+      "title": "High-Protein Black Carrot Halwa"
     }
   ]
 }
