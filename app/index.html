@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swasth</title>
+<meta name="description" content="Swasth: vegetarian recipes, meal planning, grocery lists by store, and family health tracking.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <nav class="tabs" role="tablist" aria-label="Swasth sections">
+    <button role="tab" data-tab="recipes" class="tab active" title="Recipes" aria-label="Recipes">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+    </button>
+    <button role="tab" data-tab="grocery" class="tab" title="Grocery" aria-label="Grocery">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+    </button>
+    <button role="tab" data-tab="plan" class="tab" title="Meal plan" aria-label="Meal plan">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+    </button>
+    <button role="tab" data-tab="compare" class="tab" title="Compare" aria-label="Compare">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 21h14"/><path d="M12 6l-5 0 5 0 5 0"/><path d="M7 6l-2.5 6a3.5 3.5 0 0 0 5 0L7 6z"/><path d="M17 6l-2.5 6a3.5 3.5 0 0 0 5 0L17 6z"/></svg>
+    </button>
+    <button role="tab" data-tab="health" class="tab" title="Health" aria-label="Health">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/><path d="M3.5 12h4l1.5-3 3 6 1.5-3h4"/></svg>
+    </button>
+    <button role="tab" data-tab="import" class="tab" title="Import" aria-label="Import">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+    </button>
+    <button role="tab" data-tab="ask" class="tab" title="Ask" aria-label="Ask">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </button>
+    <button role="tab" data-tab="graph" class="tab" title="Graph Lab" aria-label="Graph Lab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="8" r="3"/><circle cx="10" cy="18" r="3"/><line x1="8.5" y1="7.5" x2="15.5" y2="8"/><line x1="7.5" y1="8.5" x2="9" y2="15.5"/><line x1="16" y1="10.5" x2="12" y2="16"/></svg>
+    </button>
+    <span class="tabs-spacer"></span>
+    <button id="recipe-add" class="add-btn" type="button" title="Add recipe" aria-label="Add recipe">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="app">
+  <div id="load-error" class="notice error" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- RECIPES (home) -->
+  <section id="tab-recipes" class="panel active">
+    <input id="recipe-search" class="search" type="search" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients">
+    <div class="filters">
+      <select id="recipe-category" aria-label="Filter by category"><option value="">All categories</option></select>
+      <select id="recipe-cookbook" aria-label="Filter by cookbook"><option value="">All cookbooks</option></select>
+      <select id="recipe-sort" aria-label="Sort recipes">
+        <option value="for-now">For now (time of day + protein)</option>
+        <option value="title">Title A–Z</option>
+        <option value="protein-desc">Protein (high first)</option>
+        <option value="protein-asc">Protein (low first)</option>
+        <option value="kcal-asc">Kcal (low first)</option>
+        <option value="kcal-desc">Kcal (high first)</option>
+      </select>
+      <button id="home-reshuffle" class="btn secondary" type="button">Reshuffle</button>
+      <span class="filters-spacer"></span>
+      <button id="recipe-export" class="btn secondary" type="button">Export JSON</button>
+      <label class="btn secondary file-btn">Import JSON
+        <input id="recipe-import" type="file" accept="application/json,.json" hidden>
+      </label>
+    </div>
+    <p class="explainer"><span id="tier-pill" class="tier-pill">Daytime picks</span>
+      <span id="home-tier-note"></span>
+      <span id="recipe-count" class="dim"></span></p>
+    <div id="recipe-grid" class="card-grid"></div>
+    <p id="recipe-empty" class="dim" hidden>No recipes match. Try clearing the search or filters.</p>
+  </section>
+
+  <!-- RECIPE DETAIL -->
+  <section id="recipe-detail" class="panel narrow" hidden></section>
+
+  <!-- COOK MODE -->
+  <section id="cook-mode" class="panel narrow" hidden></section>
+
+  <!-- GROCERY -->
+  <section id="tab-grocery" class="panel narrow">
+    <div class="section-head">
+      <h2>Shopping list</h2>
+      <button id="grocery-clear-checked" class="btn secondary" type="button">Clear checked</button>
+    </div>
+    <form id="grocery-add-form" class="inline-form">
+      <input id="grocery-add-text" type="text" placeholder="Add an item…" aria-label="New grocery item" required>
+      <select id="grocery-add-store" aria-label="Store for new item"></select>
+      <button class="btn primary" type="submit">Add</button>
+    </form>
+    <div id="grocery-groups"></div>
+  </section>
+
+  <!-- MEAL PLAN -->
+  <section id="tab-plan" class="panel narrow">
+    <div class="section-head">
+      <h2>Meal plan</h2>
+      <div class="head-actions">
+        <button id="plan-clear" class="btn secondary" type="button">Clear week</button>
+        <button id="plan-grocery" class="btn primary" type="button">Add week's ingredients</button>
+      </div>
+    </div>
+    <div class="picks-box">
+      <h3 class="card-title">Your picks <span id="picks-count" class="dim caption"></span></h3>
+      <p class="dim meta">Choose up to 7 dishes you definitely want this week, then slot them (and anything else) into the days below. Bulk dishes like dal, rajma and chole work well cooked once and repeated the next day.</p>
+      <div class="picks-add">
+        <select id="picks-select" aria-label="Add a weekly pick"></select>
+        <button id="picks-add-btn" class="btn secondary" type="button">Add pick</button>
+      </div>
+      <ul id="picks-list" class="chip-list"></ul>
+    </div>
+    <div id="plan-grid" class="plan-grid"></div>
+    <p class="dim caption">Day totals use per-serving figures where available — stated nutrition when a recipe has it, otherwise the estimate. Dishes without usable numbers are left out of the total; nothing is invented. Target: at most 1500 kcal and about 80g protein a day.</p>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="tab-compare" class="panel">
+    <h2>Compare</h2>
+    <p class="dim meta">Per-serving figures. <strong>Stated</strong> = from the source; <strong>estimate</strong> = worked out from ingredients. “—” means the data does not say.</p>
+    <input id="compare-search" class="search" type="search" placeholder="Search recipes to compare" aria-label="Search recipes to compare">
+    <div class="compare-pickers">
+      <select id="compare-a" aria-label="First recipe"></select>
+      <span class="vs">vs</span>
+      <select id="compare-b" aria-label="Second recipe"></select>
+    </div>
+    <div id="compare-result"></div>
+  </section>
+
+  <!-- HEALTH -->
+  <section id="tab-health" class="panel narrow">
+    <div class="section-head">
+      <h2>Health</h2>
+      <button id="health-add-profile" class="btn secondary" type="button">+ Add person</button>
+    </div>
+    <div id="health-profiles" class="profile-pills" role="tablist" aria-label="Person"></div>
+    <form id="health-form" class="health-form">
+      <label>Date <input id="health-date" type="date" required></label>
+      <label>Type
+        <select id="health-type">
+          <option value="weight">Weight</option>
+          <option value="workout">Workout</option>
+          <option value="note">Note</option>
+        </select>
+      </label>
+      <label class="grow">Entry <input id="health-value" type="text" placeholder="e.g. 72.4 kg · rowing 20 min · slept well" required></label>
+      <button class="btn primary" type="submit">Log entry</button>
+    </form>
+    <div id="health-summary" class="dim caption"></div>
+    <ul id="health-list" class="entry-list"></ul>
+    <p id="health-empty" class="dim" hidden>No entries yet for this person.</p>
+  </section>
+
+  <!-- PLACEHOLDERS (live-app features that need Muse) -->
+  <section id="tab-import" class="panel narrow">
+    <h2>Import</h2>
+    <div class="placeholder-card">
+      <p>In the live Swasth, Import reads a Facebook or Instagram post/Reel link and saves the recipe for you. That needs Muse, so it isn't part of this standalone copy.</p>
+      <p class="dim meta">What works here instead: paste a recipe in with the <strong>+</strong> button (top right), or use <strong>Import JSON</strong> on the Recipes tab to bring in an exported library.</p>
+    </div>
+  </section>
+  <section id="tab-ask" class="panel narrow">
+    <h2>Ask</h2>
+    <div class="placeholder-card">
+      <p>In the live Swasth, Ask answers questions about your recipe library, meal plan and nutrition targets from the app's own data. That needs Muse, so it isn't part of this standalone copy.</p>
+      <p class="dim meta">What works here instead: search and filters on the Recipes tab, and the Compare tab for protein-per-calorie questions.</p>
+    </div>
+  </section>
+  <section id="tab-graph" class="panel narrow">
+    <h2>Graph Lab</h2>
+    <div class="placeholder-card">
+      <p>Graph Lab is an experiment in the live Swasth: it builds a knowledge graph from your recipes, stores, profiles and plan, and answers a question two ways. That needs Muse, so it isn't part of this standalone copy.</p>
+    </div>
+  </section>
+</main>
+
+<!-- ADD / EDIT RECIPE -->
+<dialog id="recipe-dialog">
+  <form id="recipe-form" method="dialog">
+    <h3 id="recipe-form-title" class="card-title">Add recipe</h3>
+    <input type="hidden" id="rf-id">
+    <label>Title <input id="rf-title" required></label>
+    <div class="form-row">
+      <label>Category <input id="rf-category" placeholder="e.g. Indian, Breakfast"></label>
+      <label>Cookbooks (comma-separated) <input id="rf-cookbooks"></label>
+    </div>
+    <label>Summary <textarea id="rf-summary" rows="2"></textarea></label>
+    <label>Ingredients (one per line) <textarea id="rf-ingredients" rows="6"></textarea></label>
+    <label>Directions (one step per line) <textarea id="rf-directions" rows="6"></textarea></label>
+    <label>Notes <textarea id="rf-notes" rows="2"></textarea></label>
+    <div class="form-row">
+      <label>Time <input id="rf-time" placeholder="e.g. 30 min"></label>
+      <label>Servings <input id="rf-servings-text" placeholder="e.g. 4 servings"></label>
+      <label>Serving size <input id="rf-serving-size" placeholder="e.g. 1 cup"></label>
+    </div>
+    <div class="form-row">
+      <label>Source <input id="rf-source"></label>
+      <label>Source URL <input id="rf-source-url" type="url" placeholder="https://…"></label>
+    </div>
+    <label>Stated protein (as written in source) <input id="rf-protein-text" placeholder="e.g. 25g protein per serving"></label>
+    <div class="dialog-actions">
+      <button type="button" class="btn secondary" id="rf-cancel">Cancel</button>
+      <button type="submit" class="btn primary">Save recipe</button>
+    </div>
+    <p class="dim caption">Saved in this browser (localStorage overlay on top of the data files). Use Export JSON to keep a copy.</p>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
